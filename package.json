@@ -1,0 +1,49 @@
+{
+	"name": "@aoshizuku/pi-clear",
+	"version": "0.1.0",
+	"private": false,
+	"type": "module",
+	"description": "Adds /clear to pi: start a fresh session (alias of the built-in /new)",
+	"license": "MIT",
+	"author": "AoShizuku",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/AoShizuku/pi-clear.git"
+	},
+	"homepage": "https://github.com/AoShizuku/pi-clear#readme",
+	"bugs": {
+		"url": "https://github.com/AoShizuku/pi-clear/issues"
+	},
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"slash-command",
+		"session",
+		"clear"
+	],
+	"pi": {
+		"extensions": [
+			"./src/index.ts"
+		]
+	},
+	"files": [
+		"src",
+		"!src/**/*.test.ts"
+	],
+	"scripts": {
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-coding-agent": "^1.5.0",
+		"@types/node": "^22.0.0",
+		"typescript": "^5.9.0",
+		"vitest": "^3.2.4"
+	},
+	"publishConfig": {
+		"access": "public"
+	}
+}
